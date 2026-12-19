@@ -17,7 +17,7 @@ I turn design into interfaces that are fast, accessible and maintainable. I'm ba
 ### Experience
 
 - **55 Tech**, Founder & Software Developer, 2026 to present
-- **Apresenta.me**, 2022 to 2026, from Front-end Developer to Lead and Supervisor. I personally built an estimated 400+ client websites and modernized a LESS foundation used across an estimated 800+.
+- **Apresenta.me**, 2022 to 2026, as Front-end Developer, Front-end Lead and Front-end Development Supervisor. I personally built an estimated 400+ client websites and modernized a LESS foundation used across an estimated 800+.
 
 ### Selected work
 
